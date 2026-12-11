@@ -3,7 +3,7 @@
 </h1>
 
 A collection of 10 modules designed to introduce Object-Oriented Programming in C++. \
-This project progressively covers fundamental concepts of modern C++, from basics to advanced topics like templates and STL, while adhering to the C++98 standard.
+This 42 project progressively covers fundamental concepts of modern C++, from basics to advanced topics like templates and STL, while adhering to the C++98 standard.
 
 ## Usage
 
